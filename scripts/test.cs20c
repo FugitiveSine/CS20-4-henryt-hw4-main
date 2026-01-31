@@ -1,0 +1,3 @@
+f1 a : a
+f2 b : b
+main x : ite < x 0 f1 x f2 x

@@ -1,0 +1,4 @@
+rectangle x y : * x y
+ellipse a b : * 3.14 * a b
+difference x y : - rectangle x y ellipse / x 2 / y 2
+main x y : difference x y

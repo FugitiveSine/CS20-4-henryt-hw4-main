@@ -1,0 +1,3 @@
+grow limit two ten : ite < limit * 2 two collapse limit two ten 0 grow limit * 2 two * 10 ten
+collapse limit two ten total : ite < ten 1 total ite > limit - two .5 collapse - limit two / two 2 / ten 10 + total ten collapse limit / two 2 / ten 10 total
+main x : grow x 1 1

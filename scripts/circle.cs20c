@@ -1,0 +1,3 @@
+circle radius : * PI * radius radius
+PI : 3.14159
+main : circle 2

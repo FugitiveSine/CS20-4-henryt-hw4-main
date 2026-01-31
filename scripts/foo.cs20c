@@ -1,0 +1,8 @@
+foo x : ite > x 0 bar - x 1 1
+bar x : ite > x 0 foo - x 1 0
+f_A a b c : a
+f_B a b c : b
+f_C a b c : c
+f_huh a b c : + + f_A a b c f_B a b c f_C a b c
+even x : foo x
+main y : even y

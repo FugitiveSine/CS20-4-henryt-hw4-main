@@ -1,0 +1,8 @@
+.vscode/
+build/
+bin/
+.project
+*.gch
+.DS_Store
+*.out
+*.exe
